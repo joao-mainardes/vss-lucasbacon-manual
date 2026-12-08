@@ -1,0 +1,58 @@
+/* Lucas Bacon · apresentação institucional · usa ../sistema/tokens.css */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{margin:0;background:var(--lb-preto);color:var(--lb-papel);font:400 var(--lb-t-corpo)/1.55 var(--lb-fonte-texto);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+p,h1,h2,h3{margin:0}
+:focus-visible{outline:3px solid var(--lb-azul-claro);outline-offset:3px}
+
+.slide{position:relative;height:100svh;min-height:520px;scroll-snap-align:start;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,72px);background:var(--fundo);color:var(--tinta)}
+.slide__fundo{position:absolute;inset:0;z-index:0}
+.slide__fundo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.slide__fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,12,11,.92) 8%,rgba(14,12,11,.55) 48%,rgba(14,12,11,.25))}
+.slide__fundo--couro img{filter:grayscale(1) sepia(.45) contrast(1.05)}
+.slide__fundo--feixe{left:auto;width:min(70%,124svh);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.slide__fundo--feixe::after{display:none}
+.slide>*:not(.slide__fundo){position:relative;z-index:1}
+.slide__pe{position:absolute!important;left:clamp(24px,5vw,72px);right:clamp(24px,5vw,72px);top:clamp(20px,3.5vw,44px);display:flex;justify-content:space-between;align-items:center;font-size:var(--lb-t-sm);color:var(--tinta-suave)}
+.slide__pe img{width:56px}
+.t{font:400 var(--lb-t-h2)/1.02 var(--lb-fonte-titulo);letter-spacing:var(--lb-tracking-titulo);max-width:18ch}
+.lead{font-size:var(--lb-t-lead);line-height:1.5;max-width:46ch;margin-top:20px}
+.nome{width:min(100%,1100px);display:flex;flex-direction:column;gap:10px}
+.nome img:first-child{width:90.9%}
+.capa__frase{font:400 var(--lb-t-h3)/1.25 var(--lb-fonte-titulo);max-width:30ch;margin-top:28px}
+
+.grade3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,40px);margin-top:clamp(24px,4vw,56px)}
+.item{border-top:2px solid var(--destaque);padding-top:16px}
+.item h3{font:400 var(--lb-t-h3)/1.15 var(--lb-fonte-titulo);margin-bottom:8px}
+.item p{color:var(--tinta-suave)}
+.casas{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:28px;font:400 clamp(30px,4.4vw,64px)/1.1 var(--lb-fonte-titulo);color:var(--lb-areia)}
+.pendente{display:inline-block;margin-top:24px;padding:8px 14px;background:var(--lb-papel);color:var(--lb-preto);font-size:var(--lb-t-sm);font-weight:600}
+
+.tabela{width:100%;max-width:980px;border-collapse:collapse;margin-top:clamp(24px,4vw,48px);font-size:var(--lb-t-lead)}
+.tabela th{text-align:left;font-size:var(--lb-t-sm);font-weight:600;color:var(--tinta-suave);padding:0 16px 12px 0}
+.tabela td{padding:18px 16px 18px 0;border-top:2px solid var(--fundo-2)}
+.tabela td:first-child{font-family:var(--lb-fonte-titulo);font-size:var(--lb-t-h3)}
+.tabela .valor{color:var(--destaque);font-weight:600;white-space:nowrap}
+
+.contato{font:400 clamp(40px,6vw,96px)/1 var(--lb-fonte-titulo);color:var(--lb-areia);text-decoration:none}
+.contato:hover{text-decoration:underline;text-underline-offset:10px}
+
+.nav{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9;display:flex;flex-direction:column;gap:10px}
+.nav a{width:12px;height:12px;border:2px solid var(--lb-papel);display:block;transition:background-color var(--lb-dur-rapida)}
+.nav a[aria-current="true"]{background:var(--lb-azul-claro);border-color:var(--lb-azul-claro)}
+
+@media (max-width:760px){
+  .slide{height:auto;min-height:100svh;padding-top:96px}
+  .grade3{grid-template-columns:1fr}
+  .slide__fundo--feixe{width:150%;left:-25%;height:62%}
+  .nav{display:none}
+  .tabela{font-size:var(--lb-t-corpo)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:1600px 900px;margin:0}
+@media print{
+  html{scroll-snap-type:none}
+  .slide{height:900px;width:1600px;break-after:page}
+  .nav{display:none}
+}
