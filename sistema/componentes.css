@@ -27,8 +27,7 @@
 
 /* Linha de agenda: dia · casa · ação */
 .lb-agenda{list-style:none;margin:0;padding:0}
-.lb-agenda li{display:grid;grid-template-columns:5.5ch minmax(0,1fr) auto;align-items:baseline;gap:0 var(--lb-e-4);padding:18px 0;background:linear-gradient(var(--fundo-2),var(--fundo-2)) bottom/100% 0 no-repeat}
-.lb-agenda li+li{border-top:0;box-shadow:0 -2px 0 var(--fundo-2)}
+.lb-agenda li{display:grid;grid-template-columns:5.5ch minmax(0,1fr) auto;align-items:baseline;gap:0 var(--lb-e-4);padding:18px 0;border-top:2px solid var(--fundo-2)}
 .lb-agenda__dia{font:400 var(--lb-t-h3)/1 var(--lb-fonte-titulo);color:var(--destaque)}
 .lb-agenda__casa{font:600 var(--lb-t-lead)/1.2 var(--lb-fonte-texto);color:var(--tinta)}
 .lb-agenda__casa small{display:block;font:400 var(--lb-t-sm)/1.4 var(--lb-fonte-texto);color:var(--tinta-suave);margin-top:4px}
