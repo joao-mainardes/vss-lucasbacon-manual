@@ -1,0 +1,76 @@
+/* Lucas Bacon · identidade "Luz de palco" · tokens 3.0.0
+   Fonte única de verdade. Edite aqui e rode sincronizar.py: a landing e o manual recebem a mesma cópia. */
+:root{
+  /* cor: base */
+  --lb-papel:#f2ece2;      /* off-white: o chão da marca */
+  --lb-papel-2:#e6ddcf;    /* degrau de tom sobre o papel */
+  --lb-preto:#0e0c0b;      /* preto de palco */
+  --lb-preto-2:#1c1816;    /* degrau de tom sobre o preto */
+  --lb-couro:#6b4430;      /* marrom couro */
+  --lb-couro-2:#4a2e20;    /* marrom fundo de bar */
+  --lb-areia:#c39a74;      /* marrom claro, tinta sobre o preto */
+  --lb-cinza:#8b8580;      /* fumaça: só grafismo e texto grande */
+  --lb-grafite:#57524d;    /* texto suave sobre o papel */
+  --lb-cinza-claro:#bdb5ac;/* texto suave sobre o preto e o couro */
+  --lb-azul:#2f5d8a;       /* luz de palco: a ação, o foco, o feixe */
+  --lb-azul-claro:#9cc0e3; /* azul sobre fundo escuro */
+  --lb-branco:#ffffff;     /* o brilho: texto sobre o azul, reflexo */
+
+  /* tipografia */
+  --lb-fonte-titulo:'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --lb-fonte-texto:'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --lb-t-sm:14px;
+  --lb-t-corpo:17px;
+  --lb-t-lead:20px;
+  --lb-t-h3:28px;
+  --lb-t-h2:clamp(38px, 4.8vw, 68px);
+  --lb-entrelinha-titulo:1.02;
+  --lb-entrelinha-texto:1.55;
+  --lb-tracking-titulo:-0.015em;
+
+  /* espaço */
+  --lb-e-1:4px; --lb-e-2:8px; --lb-e-3:12px; --lb-e-4:16px; --lb-e-5:24px;
+  --lb-e-6:40px; --lb-e-7:64px; --lb-e-8:104px; --lb-e-9:160px;
+  --lb-margem:clamp(16px, 2.6vw, 40px);
+  --lb-secao:clamp(96px, 12vw, 176px);
+  --lb-coluna-texto:62ch;
+
+  /* forma */
+  --lb-raio:0;
+  --lb-borda:2px;
+  --lb-alvo:48px;
+  --lb-feixe-razao:1.24;   /* largura / altura do A sem travessa */
+  --lb-feixe:polygon(50% 0, 100% 100%, 0 100%);
+
+  /* movimento */
+  --lb-dur-rapida:160ms;
+  --lb-dur-media:320ms;
+  --lb-dur-entrada:700ms;
+  --lb-dur-feixe:900ms;
+  --lb-curva-saida:cubic-bezier(.16, 1, .3, 1);
+  --lb-curva-padrao:cubic-bezier(.2, .7, .2, 1);
+  --lb-escalonar:80ms;
+}
+
+/* temas: papel (padrão), palco (preto), couro */
+:root,[data-tema="papel"]{
+  --fundo:var(--lb-papel); --fundo-2:var(--lb-papel-2);
+  --tinta:var(--lb-preto); --tinta-suave:var(--lb-grafite);
+  --destaque:var(--lb-couro);
+  --acao:var(--lb-azul); --sobre-acao:var(--lb-branco);
+  --foco:var(--lb-azul);
+}
+[data-tema="palco"]{
+  --fundo:var(--lb-preto); --fundo-2:var(--lb-preto-2);
+  --tinta:var(--lb-papel); --tinta-suave:var(--lb-cinza-claro);
+  --destaque:var(--lb-areia);
+  --acao:var(--lb-azul); --sobre-acao:var(--lb-branco);
+  --foco:var(--lb-azul-claro);
+}
+[data-tema="couro"]{
+  --fundo:var(--lb-couro); --fundo-2:var(--lb-couro-2);
+  --tinta:var(--lb-papel); --tinta-suave:#e3d3c3;
+  --destaque:var(--lb-areia);
+  --acao:var(--lb-papel); --sobre-acao:var(--lb-preto);
+  --foco:var(--lb-papel);
+}

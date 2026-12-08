@@ -1,0 +1,70 @@
+/* Lucas Bacon · componentes 3.0.0 · dependem de tokens.css. Mesma cópia na landing e no manual. */
+
+/* Botão: retângulo reto, uma cor cheia. A luz azul é a ação. */
+.lb-botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--lb-alvo);padding:0 24px;border:var(--lb-borda) solid var(--acao);border-radius:var(--lb-raio);background:var(--acao);color:var(--sobre-acao);font:600 var(--lb-t-corpo)/1 var(--lb-fonte-texto);letter-spacing:.01em;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform var(--lb-dur-rapida) var(--lb-curva-padrao),background-color var(--lb-dur-rapida),color var(--lb-dur-rapida)}
+.lb-botao:hover{transform:translateY(-2px)}
+.lb-botao:active{transform:translateY(0) scale(.98)}
+.lb-botao:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.lb-botao[disabled],.lb-botao[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none}
+.lb-botao--contorno{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.lb-botao--contorno:hover{background:var(--tinta);color:var(--fundo)}
+.lb-botao .lb-seta{width:18px;height:18px;transition:transform var(--lb-dur-rapida) var(--lb-curva-padrao)}
+.lb-botao:hover .lb-seta{transform:translateX(3px)}
+
+/* Link de texto */
+.lb-link{color:var(--tinta);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--destaque);transition:text-decoration-color var(--lb-dur-rapida),text-underline-offset var(--lb-dur-rapida)}
+.lb-link:hover{text-decoration-color:currentColor;text-underline-offset:7px}
+.lb-link:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+
+/* Abas (casas, variações) */
+.lb-abas{display:flex;flex-wrap:wrap;gap:6px 22px}
+.lb-aba{appearance:none;background:none;border:0;padding:6px 0;min-height:40px;color:var(--tinta-suave);font:500 var(--lb-t-lead)/1.1 var(--lb-fonte-texto);cursor:pointer;position:relative;transition:color var(--lb-dur-rapida)}
+.lb-aba::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--destaque);transform:scaleX(0);transform-origin:left;transition:transform var(--lb-dur-media) var(--lb-curva-saida)}
+.lb-aba:hover{color:var(--tinta)}
+.lb-aba[aria-selected="true"]{color:var(--tinta)}
+.lb-aba[aria-selected="true"]::after{transform:scaleX(1)}
+.lb-aba:focus-visible{outline:3px solid var(--foco);outline-offset:4px}
+
+/* Linha de agenda: dia · casa · ação */
+.lb-agenda{list-style:none;margin:0;padding:0}
+.lb-agenda li{display:grid;grid-template-columns:5.5ch minmax(0,1fr) auto;align-items:baseline;gap:0 var(--lb-e-4);padding:18px 0;background:linear-gradient(var(--fundo-2),var(--fundo-2)) bottom/100% 0 no-repeat}
+.lb-agenda li+li{border-top:0;box-shadow:0 -2px 0 var(--fundo-2)}
+.lb-agenda__dia{font:400 var(--lb-t-h3)/1 var(--lb-fonte-titulo);color:var(--destaque)}
+.lb-agenda__casa{font:600 var(--lb-t-lead)/1.2 var(--lb-fonte-texto);color:var(--tinta)}
+.lb-agenda__casa small{display:block;font:400 var(--lb-t-sm)/1.4 var(--lb-fonte-texto);color:var(--tinta-suave);margin-top:4px}
+.lb-agenda__acao{font:600 var(--lb-t-sm)/1 var(--lb-fonte-texto);color:var(--tinta);display:inline-flex;align-items:center;gap:6px;min-height:40px}
+a.lb-agenda__acao{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--destaque)}
+a.lb-agenda__acao:hover{text-decoration-color:currentColor}
+span.lb-agenda__acao{color:var(--tinta-suave)}
+
+/* Campo e opção */
+.lb-campo{display:grid;gap:8px}
+.lb-campo>span{font:600 var(--lb-t-sm)/1 var(--lb-fonte-texto);color:var(--tinta)}
+.lb-campo input{min-height:var(--lb-alvo);padding:0 14px;border:var(--lb-borda) solid var(--tinta-suave);border-radius:var(--lb-raio);background:var(--fundo);color:var(--tinta);font:400 var(--lb-t-corpo)/1 var(--lb-fonte-texto);width:100%}
+.lb-campo input:hover{border-color:var(--tinta)}
+.lb-campo input:focus{outline:3px solid var(--foco);outline-offset:2px;border-color:var(--tinta)}
+.lb-campo input:disabled{opacity:.5}
+.lb-opcoes{display:flex;flex-wrap:wrap;gap:8px}
+.lb-opcao{position:relative}
+.lb-opcao input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.lb-opcao span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:var(--lb-borda) solid var(--tinta-suave);color:var(--tinta);font:500 var(--lb-t-corpo)/1 var(--lb-fonte-texto);transition:background-color var(--lb-dur-rapida),color var(--lb-dur-rapida),border-color var(--lb-dur-rapida)}
+.lb-opcao:hover span{border-color:var(--tinta)}
+.lb-opcao input:checked+span{background:var(--tinta);color:var(--fundo);border-color:var(--tinta)}
+.lb-opcao input:focus-visible+span{outline:3px solid var(--foco);outline-offset:3px}
+
+/* Bilhete: o ingresso de papel, com os dois recortes de canhoto */
+.lb-bilhete{position:relative;background:var(--lb-papel);color:var(--lb-preto);padding:18px 22px;clip-path:polygon(0 0,100% 0,100% calc(50% - 10px),calc(100% - 10px) 50%,100% calc(50% + 10px),100% 100%,0 100%,0 calc(50% + 10px),10px 50%,0 calc(50% - 10px))}
+.lb-bilhete__rotulo{display:block;font:600 var(--lb-t-sm)/1 var(--lb-fonte-texto);color:var(--lb-grafite);margin-bottom:8px}
+.lb-bilhete p{margin:0;font:400 var(--lb-t-lead)/1.45 var(--lb-fonte-titulo)}
+
+/* Feixe: a moldura em forma do A sem travessa */
+.lb-feixe{clip-path:var(--lb-feixe);aspect-ratio:var(--lb-feixe-razao);overflow:hidden;background:var(--lb-preto-2)}
+.lb-feixe img{width:100%;height:100%;object-fit:cover}
+
+/* Tratamentos de foto */
+.lb-foto--palco{filter:grayscale(1) contrast(1.12) brightness(1.02)}
+.lb-foto--couro{filter:grayscale(1) sepia(.42) contrast(1.08) brightness(.98)}
+
+@media (prefers-reduced-motion:reduce){
+  .lb-botao,.lb-aba::after,.lb-link,.lb-opcao span{transition:none}
+}

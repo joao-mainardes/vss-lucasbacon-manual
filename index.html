@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lucas Bacon · Manual da marca e design system 3.0</title>
+<meta name="description" content="Identidade Luz de palco: conceito, cores, tipografia, logotipo, fotografia, componentes, movimento, aplicações e tokens.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0c0b">
+<link rel="icon" href="sistema/logo/monograma-couro.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=DM+Serif+Display&display=swap">
+<link rel="stylesheet" href="sistema/tokens.css?v=3">
+<link rel="stylesheet" href="sistema/componentes.css?v=3">
+<link rel="stylesheet" href="manual.css?v=1">
+</head>
+<body>
+<a class="pular" href="#c1">Pular para o conteúdo</a>
+
+<aside class="indice" data-tema="palco" aria-label="Capítulos">
+  <a class="indice__marca" href="#topo"><img src="sistema/logo/monograma-papel.svg" alt="Lucas Bacon" width="404" height="181"></a>
+  <p class="indice__titulo">Manual da marca 3.0</p>
+  <nav><ol id="indice-lista">
+    <li><a href="#c1">Conceito e posicionamento</a></li>
+    <li><a href="#c2">Identidade e personalidade</a></li>
+    <li><a href="#c3">Paleta e proporções</a></li>
+    <li><a href="#c4">Tipografia</a></li>
+    <li><a href="#c5">Logotipo</a></li>
+    <li><a href="#c6">Direção fotográfica</a></li>
+    <li><a href="#c7">Elementos gráficos</a></li>
+    <li><a href="#c8">Grid e espaço</a></li>
+    <li><a href="#c9">Componentes</a></li>
+    <li><a href="#c10">Movimento</a></li>
+    <li><a href="#c11">Aplicações</a></li>
+    <li><a href="#c12">Certo e errado</a></li>
+    <li><a href="#c13">Design tokens</a></li>
+  </ol></nav>
+  <a class="indice__site" href="../lucasbacon/">Ver a landing</a>
+</aside>
+
+<main>
+  <header class="capa" id="topo" data-tema="palco">
+    <div class="capa__feixe" aria-hidden="true"><img class="lb-foto--palco" src="img/lucas-bacon-ao-vivo-web.webp" alt="" width="700" height="1050"></div>
+    <div class="capa__texto">
+      <p class="capa__sobre">Manual da marca e design system · versão 3.0 · dezembro de 2026</p>
+      <h1 class="capa__nome"><img src="sistema/logo/assinatura-lucas-papel.svg" alt="Lucas" width="931" height="197"><img src="sistema/logo/assinatura-bacon-areia.svg" alt="Bacon" width="1024" height="201"></h1>
+      <p class="capa__ideia">Luz de palco. O A sem travessa da assinatura vira o feixe que acende sobre quem canta.</p>
+    </div>
+  </header>
+
+  <!-- 1 -->
+  <section class="cap" id="c1" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">1</span><h2 class="cap__t">Conceito e posicionamento</h2></div>
+    <div class="duas">
+      <p class="cap__lead">Lucas Bacon é cantor de Curitiba e se apresenta ao vivo nas casas da cidade e em eventos particulares. A marca existe para duas tarefas: avisar onde ele canta esta semana e facilitar o pedido de quem quer contratar o show.</p>
+      <div class="pilha">
+        <div class="ficha"><h3>A ideia</h3><p>Na assinatura do Lucas, o A não tem travessa. Ele já tem a forma de um feixe de luz que desce sobre o palco. A identidade usa esse A como moldura, recorte e luz.</p></div>
+        <div class="ficha"><h3>Frase de posicionamento</h3><p>O nome fica. A casa muda. A luz acende onde ele canta.</p></div>
+        <div class="ficha ficha--pendente"><h3>A confirmar com o Lucas</h3><p>Gênero musical declarado, repertório, formação da banda, cidades atendidas e canal oficial de contratação. Nada disso aparece nas peças até ser confirmado.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="cap" id="c2" data-tema="palco">
+    <div class="cap__cab"><span class="cap__n">2</span><h2 class="cap__t">Identidade e personalidade</h2></div>
+    <div class="tracos">
+      <div><h3>Presente</h3><p>Fala de agora: esta semana, esta casa, este palco. Nunca de carreira inventada.</p></div>
+      <div><h3>Direto</h3><p>Frases curtas, convite claro. "Onde encontro vocês esta semana?" é a voz dele.</p></div>
+      <div><h3>Autoral</h3><p>A assinatura é a mão do artista. Ela nunca é redesenhada, só recolorida.</p></div>
+      <div><h3>Noturno</h3><p>O preto é o palco, o papel é o cartaz, o couro é o bar. O azul é só a luz.</p></div>
+    </div>
+    <div class="voz">
+      <div class="voz__lado"><p class="voz__rotulo">Soa como ele</p><p class="voz__frase">"Quinta tem Folks. Te vejo lá?"</p></div>
+      <div class="voz__lado voz__lado--nao"><p class="voz__rotulo">Não soa como ele</p><p class="voz__frase">"O maior fenômeno da música paranaense!"</p></div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="cap" id="c3" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">3</span><h2 class="cap__t">Paleta, códigos e proporções</h2></div>
+    <p class="cap__lead">Seis cores do artista, em hierarquia. Toque numa amostra para copiar o código.</p>
+    <div class="proporcao" id="proporcao" aria-label="Proporção de uso das cores">
+      <span style="flex:40;background:var(--lb-papel)"></span><span style="flex:30;background:var(--lb-preto)"></span><span style="flex:18;background:var(--lb-couro)"></span><span style="flex:6;background:var(--lb-cinza)"></span><span style="flex:5;background:var(--lb-azul)"></span><span style="flex:1;background:var(--lb-branco)"></span>
+    </div>
+    <div class="cores" id="cores"></div>
+    <p class="nota" id="copiado" aria-live="polite"></p>
+    <h3 class="sub">Combinações aprovadas</h3>
+    <div class="pares">
+      <div class="par" style="background:var(--lb-preto);color:var(--lb-papel)">Papel sobre preto <b>16,6 : 1</b></div>
+      <div class="par" style="background:var(--lb-papel);color:var(--lb-couro)">Couro sobre papel <b>7,2 : 1</b></div>
+      <div class="par" style="background:var(--lb-couro);color:var(--lb-papel)">Papel sobre couro <b>7,2 : 1</b></div>
+      <div class="par" style="background:var(--lb-preto);color:var(--lb-areia)">Areia sobre preto <b>7,6 : 1</b></div>
+      <div class="par" style="background:var(--lb-azul);color:var(--lb-branco)">Branco sobre azul <b>6,9 : 1</b></div>
+      <div class="par par--nao" style="background:var(--lb-azul);color:var(--lb-preto)">Preto sobre azul <b>2,8 : 1, não usar</b></div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="cap" id="c4" data-tema="couro">
+    <div class="cap__cab"><span class="cap__n">4</span><h2 class="cap__t">Tipografia e hierarquia</h2></div>
+    <div class="duas">
+      <div class="fonte"><p class="fonte__amostra fonte__amostra--titulo">Aa</p><h3>DM Serif Display</h3><p>Títulos e datas. Uma serifada de cartaz, de contraste alto, parente do traço da assinatura.</p></div>
+      <div class="fonte"><p class="fonte__amostra fonte__amostra--texto">Aa</p><h3>Archivo</h3><p>Texto, botões e formulários. Grotesca firme, legível no celular, em 400, 500 e 600.</p></div>
+    </div>
+    <h3 class="sub">Escala, com cinco tamanhos</h3>
+    <label class="tester"><span>Escreva para testar</span><input id="tester" type="text" value="Onde encontro vocês esta semana?" maxlength="60"></label>
+    <div class="escala" id="escala">
+      <div><span class="escala__tok">--lb-t-h2 · 38 a 68 px</span><p class="es" style="font:400 var(--lb-t-h2)/1.02 var(--lb-fonte-titulo)"></p></div>
+      <div><span class="escala__tok">--lb-t-h3 · 28 px</span><p class="es" style="font:400 var(--lb-t-h3)/1.15 var(--lb-fonte-titulo)"></p></div>
+      <div><span class="escala__tok">--lb-t-lead · 20 px</span><p class="es" style="font:400 var(--lb-t-lead)/1.5 var(--lb-fonte-texto)"></p></div>
+      <div><span class="escala__tok">--lb-t-corpo · 17 px</span><p class="es" style="font:400 var(--lb-t-corpo)/1.55 var(--lb-fonte-texto)"></p></div>
+      <div><span class="escala__tok">--lb-t-sm · 14 px</span><p class="es" style="font:600 var(--lb-t-sm)/1.4 var(--lb-fonte-texto)"></p></div>
+    </div>
+    <p class="nota">O nome do artista nunca é digitado em fonte: ele entra sempre como a assinatura.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="cap" id="c5" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">5</span><h2 class="cap__t">Logotipo, variações e regras</h2></div>
+    <p class="cap__lead">A assinatura do artista é o logo. Três desenhos, cinco cores. Escolha o fundo para ver a cor certa.</p>
+    <div class="lb-abas" role="tablist" aria-label="Fundo do logotipo" id="fundos">
+      <button class="lb-aba" role="tab" aria-selected="true" data-fundo="papel">Papel</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-fundo="preto">Preto</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-fundo="couro">Couro</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-fundo="azul">Azul</button>
+    </div>
+    <div class="logos" id="logos">
+      <figure><div class="logo__caixa"><img data-arte="assinatura" alt="Assinatura empilhada" width="1020" height="402"></div><figcaption>Assinatura empilhada · principal</figcaption></figure>
+      <figure><div class="logo__caixa"><img data-arte="linha" alt="Assinatura em linha" width="2006" height="193"></div><figcaption>Em linha · faixas e rodapés</figcaption></figure>
+      <figure><div class="logo__caixa"><img data-arte="monograma" alt="Monograma LB" width="404" height="181"></div><figcaption>Monograma · avatar e ícone</figcaption></figure>
+    </div>
+    <div class="regras">
+      <div><h3>Área de proteção</h3><p>A altura do A em volta de toda a assinatura. Nada entra nesse espaço.</p></div>
+      <div><h3>Tamanho mínimo</h3><p>Empilhada com 96 px de largura; em linha com 140 px; monograma com 24 px.</p></div>
+      <div><h3>Nome em duas tintas</h3><p>No palco, LUCAS em papel e BACON em areia. É a única divisão permitida.</p></div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="cap" id="c6" data-tema="palco">
+    <div class="cap__cab"><span class="cap__n">6</span><h2 class="cap__t">Direção fotográfica</h2></div>
+    <p class="cap__lead">Fotos reais de show, nunca banco de imagem. Luz dura, fundo escuro, microfone na mão. Compare os tratamentos.</p>
+    <div class="lb-abas" role="tablist" aria-label="Tratamento" id="tratamentos">
+      <button class="lb-aba" role="tab" aria-selected="false" data-trat="">Original</button>
+      <button class="lb-aba" role="tab" aria-selected="true" data-trat="lb-foto--palco">Palco (P&amp;B)</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-trat="lb-foto--couro">Couro</button>
+    </div>
+    <div class="fotos" id="fotos">
+      <figure><img class="lb-foto--palco" src="img/lucas-bacon-ao-vivo-web.webp" alt="Lucas cantando de olhos fechados" width="700" height="1050" loading="lazy"><figcaption>Rosto e microfone: a foto do feixe</figcaption></figure>
+      <figure><img class="lb-foto--palco" src="img/lucas-bacon-palco-folks.webp" alt="Lucas no palco do Folks Pub Sertanejo" width="1100" height="1600" loading="lazy"><figcaption>A casa no fundo: a foto da agenda</figcaption></figure>
+      <figure><img class="lb-foto--palco" src="img/lucas-bacon-palco-pb.webp" alt="Lucas no palco sob as luzes" width="1080" height="1920" loading="lazy"><figcaption>Luz de teto: a foto de clima</figcaption></figure>
+      <figure><img class="lb-foto--palco" src="img/lucas-bacon-retrato-contratacao.webp" alt="Retrato do Lucas de braços cruzados" width="952" height="1535" loading="lazy"><figcaption>Retrato: a foto da contratação</figcaption></figure>
+    </div>
+    <div class="regras regras--claras">
+      <div><h3>Fazer</h3><p>Cortar com o rosto no terço de cima do feixe. Manter o fone de retorno e o microfone: são prova de que é ao vivo.</p></div>
+      <div><h3>Evitar</h3><p>Filtro colorido, foto gerada ou editada por IA, recorte com borda dura, texto sobre o rosto.</p></div>
+      <div><h3>A confirmar</h3><p>Arquivos originais do ensaio de estúdio e crédito do fotógrafo de cada imagem.</p></div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="cap" id="c7" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">7</span><h2 class="cap__t">Iconografia, texturas e elementos</h2></div>
+    <p class="cap__lead">Um elemento só: o feixe. Arraste para mirar a luz e escolha a foto que ele recorta.</p>
+    <div class="gerador">
+      <div class="gerador__palco"><div class="lb-feixe gerador__feixe" id="g-feixe"><img id="g-foto" class="lb-foto--palco" src="img/lucas-bacon-ao-vivo-web.webp" alt="" width="700" height="1050"></div></div>
+      <div class="gerador__ctrl">
+        <label class="lb-campo"><span>Ápice da luz: <output id="g-val">50%</output></span><input id="g-ax" type="range" min="20" max="80" value="50"></label>
+        <fieldset class="pedido-like"><legend>Preenchimento</legend>
+          <div class="lb-opcoes" id="g-preenche">
+            <label class="lb-opcao"><input type="radio" name="g" value="foto" checked><span>Foto</span></label>
+            <label class="lb-opcao"><input type="radio" name="g" value="azul"><span>Luz azul</span></label>
+            <label class="lb-opcao"><input type="radio" name="g" value="couro"><span>Couro</span></label>
+          </div>
+        </fieldset>
+        <p class="nota">O feixe tem a proporção do A: largura 1,24 vez a altura. Um por peça, nunca repetido em padrão.</p>
+      </div>
+    </div>
+    <h3 class="sub">Ícones</h3>
+    <div class="icones">
+      <figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg><figcaption>Seguir</figcaption></figure>
+      <figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><figcaption>Como chegar</figcaption></figure>
+      <figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 20H3z"/></svg><figcaption>Feixe</figcaption></figure>
+      <figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><figcaption>Direct</figcaption></figure>
+    </div>
+    <p class="nota">Traço de 2 px, cantos retos, sempre ao lado de uma palavra. Sem ícone em círculo, sem emoji.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="cap" id="c8" data-tema="couro">
+    <div class="cap__cab"><span class="cap__n">8</span><h2 class="cap__t">Grid, espaços e composição</h2></div>
+    <p class="cap__lead">Doze colunas e margens iguais. Ligue a grade para ver como a landing se organiza.</p>
+    <button class="lb-botao" type="button" id="grade-btn" aria-pressed="false">Mostrar a grade</button>
+    <div class="espacos">
+      <div><i style="width:4px"></i><span>e-1 · 4</span></div><div><i style="width:8px"></i><span>e-2 · 8</span></div><div><i style="width:12px"></i><span>e-3 · 12</span></div><div><i style="width:16px"></i><span>e-4 · 16</span></div><div><i style="width:24px"></i><span>e-5 · 24</span></div><div><i style="width:40px"></i><span>e-6 · 40</span></div><div><i style="width:64px"></i><span>e-7 · 64</span></div><div><i style="width:104px"></i><span>e-8 · 104</span></div><div><i style="width:160px"></i><span>e-9 · 160</span></div>
+    </div>
+    <div class="regras regras--claras">
+      <div><h3>O nome é a arquitetura</h3><p>Na abertura, a assinatura ocupa a largura toda. Depois dela, a página fica calma: uma coluna ou duas.</p></div>
+      <div><h3>Margem</h3><p>De 16 a 40 px, a mesma nos dois lados, em todas as seções.</p></div>
+      <div><h3>Ritmo</h3><p>Seções separadas por 96 a 176 px e por troca de fundo: palco, papel, couro.</p></div>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="cap" id="c9" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">9</span><h2 class="cap__t">Componentes digitais e estados</h2></div>
+    <p class="cap__lead">Os mesmos arquivos da landing. Troque o tema para ver cada componente no seu fundo.</p>
+    <div class="lb-abas" role="tablist" aria-label="Tema dos componentes" id="temas">
+      <button class="lb-aba" role="tab" aria-selected="true" data-t="papel">Papel</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-t="palco">Palco</button>
+      <button class="lb-aba" role="tab" aria-selected="false" data-t="couro">Couro</button>
+    </div>
+    <div class="vitrine" id="vitrine" data-tema="papel">
+      <div class="vitrine__item"><p class="vitrine__rot">Botão · padrão, contorno, desativado</p>
+        <div class="linha"><button class="lb-botao" type="button">Ver agenda</button><button class="lb-botao lb-botao--contorno" type="button">Contratar</button><button class="lb-botao" type="button" disabled>Esgotado</button></div></div>
+      <div class="vitrine__item"><p class="vitrine__rot">Link</p><a class="lb-link" href="#c9">Contratar show</a></div>
+      <div class="vitrine__item"><p class="vitrine__rot">Abas</p><div class="lb-abas" role="tablist" aria-label="Exemplo"><button class="lb-aba" role="tab" aria-selected="true">Cabruca</button><button class="lb-aba" role="tab" aria-selected="false">Folks</button><button class="lb-aba" role="tab" aria-selected="false">Gitano</button></div></div>
+      <div class="vitrine__item vitrine__item--largo"><p class="vitrine__rot">Linha de agenda</p><ol class="lb-agenda"><li><span class="lb-agenda__dia">10</span><span class="lb-agenda__casa">Folks<small>Exemplo · Aberto ao público</small></span><a class="lb-agenda__acao" href="#c9">Como chegar</a></li></ol></div>
+      <div class="vitrine__item"><p class="vitrine__rot">Opção e campo</p><div class="lb-opcoes"><label class="lb-opcao"><input type="radio" name="v" checked><span>Casa de show</span></label><label class="lb-opcao"><input type="radio" name="v"><span>Empresa</span></label></div><label class="lb-campo" style="margin-top:14px"><span>Cidade</span><input type="text" value="Curitiba"></label></div>
+      <div class="vitrine__item"><p class="vitrine__rot">Bilhete</p><div class="lb-bilhete"><span class="lb-bilhete__rotulo">Sua mensagem</span><p>Oi, Lucas! Quero levar o seu show para um evento particular.</p></div></div>
+    </div>
+    <p class="nota">Estados: o botão sobe 2 px no hover e afunda no clique; foco sempre com contorno de 3 px na cor de foco do tema; desativado a 45% de opacidade.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="cap" id="c10" data-tema="palco">
+    <div class="cap__cab"><span class="cap__n">10</span><h2 class="cap__t">Animações e movimento</h2></div>
+    <p class="cap__lead">A luz acende, o nome sobe, a casa troca. Nada pisca, nada quica. Toque para repetir cada demonstração.</p>
+    <div class="demos">
+      <button class="demo" type="button" data-demo="acende"><span class="demo__cena"><span class="demo__feixe"></span></span><b>Acender</b><small>900 ms · curva de saída</small></button>
+      <button class="demo" type="button" data-demo="sobe"><span class="demo__cena demo__cena--texto"><span class="demo__mascara"><span>Folks</span></span></span><b>Subir mascarado</b><small>700 ms · títulos e casas</small></button>
+      <button class="demo" type="button" data-demo="mira"><span class="demo__cena"><span class="demo__feixe demo__feixe--mira"></span></span><b>Mirar</b><small>segue o cursor · respira sozinho</small></button>
+      <button class="demo" type="button" data-demo="escalona"><span class="demo__cena demo__cena--linhas"><i></i><i></i><i></i></span><b>Escalonar</b><small>80 ms entre itens</small></button>
+    </div>
+    <div class="tempos">
+      <div><b>160 ms</b><span>hover e cor</span></div><div><b>320 ms</b><span>abas e trocas</span></div><div><b>700 ms</b><span>entradas</span></div><div><b>900 ms</b><span>o feixe</span></div>
+    </div>
+    <p class="nota">Com "reduzir movimento" ligado no aparelho, tudo aparece no lugar final, sem animação.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="cap" id="c11" data-tema="papel">
+    <div class="cap__cab"><span class="cap__n">11</span><h2 class="cap__t">Aplicações</h2></div>
+    <p class="cap__lead">Story, post, capa e ingresso, montados só com o sistema. Datas e casas são de exemplo.</p>
+    <div class="apps">
+      <figure class="app app--story" data-tema="palco">
+        <div class="app__feixe"><img class="lb-foto--palco" src="img/lucas-bacon-ao-vivo-web.webp" alt="" width="700" height="1050" loading="lazy"></div>
+        <p class="app__casa">Folks</p><p class="app__data">Quinta · exemplo</p>
+        <img class="app__nome" src="sistema/logo/assinatura-papel.svg" alt="" width="1020" height="402">
+        <figcaption>Story 9:16 · agenda da semana</figcaption>
+      </figure>
+      <figure class="app app--post" data-tema="couro">
+        <img class="app__nome" src="sistema/logo/assinatura-papel.svg" alt="" width="1020" height="402">
+        <p class="app__frase">Onde encontro vocês esta semana?</p>
+        <ol class="app__lista"><li><b>10</b> Folks</li><li><b>11</b> Evento particular</li><li><b>13</b> Folks</li></ol>
+        <figcaption>Post 4:5 · semana</figcaption>
+      </figure>
+      <figure class="app app--capa" data-tema="palco">
+        <div class="app__feixe app__feixe--capa"><img class="lb-foto--palco" src="img/lucas-bacon-palco-pb.webp" alt="" width="1080" height="1920" loading="lazy"></div>
+        <img class="app__linha" src="sistema/logo/linha-papel.svg" alt="" width="2006" height="193">
+        <figcaption>Capa de perfil 3:1</figcaption>
+      </figure>
+      <figure class="app app--ingresso">
+        <div class="lb-bilhete app__bilhete"><span class="lb-bilhete__rotulo">Lucas Bacon · ao vivo</span><p>Folks Pub Sertanejo</p><p class="app__mini">Exemplo · data e valor a confirmar</p></div>
+        <figcaption>Ingresso e lista de convidados</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section class="cap" id="c12" data-tema="couro">
+    <div class="cap__cab"><span class="cap__n">12</span><h2 class="cap__t">Usos certos e errados</h2></div>
+    <div class="certos">
+      <figure class="ce ce--sim"><div class="ce__arte" style="background:var(--lb-preto)"><img src="sistema/logo/assinatura-papel.svg" alt="" width="1020" height="402"></div><figcaption><b>Certo.</b> Assinatura papel sobre o preto.</figcaption></figure>
+      <figure class="ce ce--nao"><div class="ce__arte" style="background:var(--lb-preto)"><img src="sistema/logo/assinatura-papel.svg" alt="" width="1020" height="402" style="transform:scaleX(1.4)"></div><figcaption><b>Errado.</b> Esticar ou condensar a assinatura.</figcaption></figure>
+      <figure class="ce ce--sim"><div class="ce__arte" style="background:var(--lb-papel)"><div class="lb-feixe" style="width:62%"><img class="lb-foto--palco" src="img/lucas-bacon-ao-vivo-web.webp" alt="" width="700" height="1050" loading="lazy"></div></div><figcaption><b>Certo.</b> Um feixe, com o rosto no alto.</figcaption></figure>
+      <figure class="ce ce--nao"><div class="ce__arte ce__arte--padrao" style="background:var(--lb-papel)"></div><figcaption><b>Errado.</b> Repetir o feixe como estampa.</figcaption></figure>
+      <figure class="ce ce--sim"><div class="ce__arte" style="background:var(--lb-azul)"><span class="ce__botao">Ver agenda</span></div><figcaption><b>Certo.</b> Azul só para a ação.</figcaption></figure>
+      <figure class="ce ce--nao"><div class="ce__arte" style="background:var(--lb-azul)"><img src="sistema/logo/assinatura-couro.svg" alt="" width="1020" height="402"></div><figcaption><b>Errado.</b> Couro sobre azul: 1,2 : 1, some.</figcaption></figure>
+      <figure class="ce ce--nao"><div class="ce__arte" style="background:var(--lb-preto)"><p class="ce__falso">LUCAS BACON</p></div><figcaption><b>Errado.</b> Digitar o nome em fonte.</figcaption></figure>
+      <figure class="ce ce--nao"><div class="ce__arte" style="background:var(--lb-papel)"><p class="ce__falso ce__falso--claro">"Sucesso absoluto em todo o Brasil!"</p></div><figcaption><b>Errado.</b> Prometer o que não foi confirmado.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 13 -->
+  <section class="cap" id="c13" data-tema="palco">
+    <div class="cap__cab"><span class="cap__n">13</span><h2 class="cap__t">Design tokens</h2></div>
+    <p class="cap__lead">Uma fonte só: <code>sistema-v3/tokens.css</code>. O script <code>sincronizar.py</code> copia a mesma versão para a landing e para este manual e confere o hash.</p>
+    <div class="linha">
+      <a class="lb-botao" href="sistema/tokens.css" download>Baixar tokens.css</a>
+      <a class="lb-botao lb-botao--contorno" href="sistema/tokens.json" download>Baixar tokens.json</a>
+      <a class="lb-botao lb-botao--contorno" href="sistema/componentes.css" download>Baixar componentes.css</a>
+    </div>
+    <div class="tokens" id="tokens"></div>
+  </section>
+</main>
+
+<footer class="pe" data-tema="papel">
+  <img src="sistema/logo/linha-preto.svg" alt="Lucas Bacon" width="2006" height="193" loading="lazy">
+  <p>Manual da marca 3.0 · identidade Luz de palco · dezembro de 2026. Documento de trabalho: posicionamento, fotos e contatos dependem de confirmação do artista.</p>
+</footer>
+<div class="grade" id="grade" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<script src="manual.js?v=1"></script>
+</body>
+</html>
